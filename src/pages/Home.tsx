@@ -38,14 +38,24 @@ export function Home() {
 
   return (
     <div className="pb-24">
-      <section className="relative h-[75vh] md:h-auto flex items-center justify-center overflow-hidden">
+      <section className="relative h-[75vh] md:h-auto flex items-center justify-center overflow-hidden md:overflow-visible">
         <div className="relative z-10 w-full max-w-7xl mx-auto px-4 md:px-8 flex items-center justify-center md:justify-start">
-          <img
-            src={furnaceLogo}
-            alt=""
-            aria-hidden="true"
-            className="hidden relative bottom-20 right-1 md:block w-[300px] h-auto opacity-95 pointer-events-none select-none"
-          />
+          <div className="hidden md:block relative pointer-events-none select-none">
+            <div className="absolute left-[150px] top-[150px] z-20">
+              <span className="smoke-puff smoke-x-1 smoke-delay-1" />
+              <span className="smoke-puff smoke-x-2 smoke-delay-2" />
+              <span className="smoke-puff smoke-x-3 smoke-delay-3" />
+              <span className="smoke-puff smoke-x-4 smoke-delay-4" />
+              <span className="smoke-puff smoke-x-2 smoke-delay-5" />
+              <span className="smoke-puff smoke-x-3 smoke-delay-6" />
+            </div>
+            <img
+              src={furnaceLogo}
+              alt=""
+              aria-hidden="true"
+              className="relative bottom-20 z-10 w-[300px] h-auto opacity-95"
+            />
+          </div>
           <div className="text-center px-4 md:px-0 md:ml-44 lg:ml-64">
           <div className="mb-8">
             <button
